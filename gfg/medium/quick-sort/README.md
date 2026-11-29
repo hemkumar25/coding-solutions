@@ -31,7 +31,7 @@ Explanation: All elements are identical, so the array remains unchanged.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-28T16:19:10.096Z  
+**Submitted:** 2026-11-29T15:07:14.509Z  
 
 ```java
 
