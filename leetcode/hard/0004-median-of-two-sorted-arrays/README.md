@@ -44,9 +44,9 @@ Explanation: merged array = [1,2,3,4] and median is (2 + 3) / 2 = 2.5.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 3 ms (beats 78.36%)  
-**Memory:** 48.4 MB (beats 51.02%)  
-**Submitted:** 2026-11-30T15:50:57.515Z  
+**Runtime:** 3 ms (beats 79.84%)  
+**Memory:** 48.6 MB (beats 37.11%)  
+**Submitted:** 2026-12-01T15:07:48.330Z  
 
 ```java
 class Solution {
