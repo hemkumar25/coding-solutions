@@ -1,23 +1,17 @@
 class Solution {
     public int majorityElement(int[] nums) {
-        HashMap<Integer,Integer> map = new HashMap<>();
+        int freq = 0;
+        int ans = 0;
 
-        int candidate = 0;
-        int count = 0;
-
-        for (int num : nums) {
-
-            if (count == 0) {
-                candidate = num;
-            }
-
-            if (num == candidate) {
-                count++;
-            } else {
-                count--;
+        for(int i = 0; i<nums.length; i++){
+            if(nums[i] == ans){
+                freq++;
+            }else if(freq == 0){
+                ans = nums[i];
+            }else{
+                freq--;
             }
         }
-
-        return candidate;
+        return ans;
     }
 }
