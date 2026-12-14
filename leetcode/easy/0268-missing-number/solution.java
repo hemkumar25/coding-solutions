@@ -1,15 +1,11 @@
 class Solution {
     public int missingNumber(int[] nums) {
-        Arrays.sort(nums);
-        int start = 0;
-        int end = nums.length-1;
+       int n = nums.length;
+       int sum = n*(n+1)/2;
 
-        while(start<=end){
-            int mid = start + (end -start)/2;
-
-            if(mid == nums[mid]) start = mid+1;
-            else end = mid-1;
-        }
-        return start;
+       for(int num : nums){
+        sum = sum - num;
+       }
+       return sum;
     }
 }
