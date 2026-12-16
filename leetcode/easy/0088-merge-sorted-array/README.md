@@ -12,6 +12,8 @@ The final sorted array should not be returned by the function, but instead be  *
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -61,31 +63,34 @@ Note that because m = 0, there are no elements in nums1. The 0 is only there to 
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 43.5 MB (beats 95.05%)  
-**Submitted:** 2026-09-14T06:59:10.650Z  
+**Memory:** 43.4 MB (beats 26.58%)  
+**Submitted:** 2026-12-16T08:30:46.930Z  
 
 ```java
 class Solution {
     public void merge(int[] nums1, int m, int[] nums2, int n) {
-        int index = m+n-1, i= m-1 , j = n-1;
+        if(nums1.length == 0){
+            return;
+        }
+      int i = m-1;
+      int j = n-1;
+      int index = m+n-1;
 
-        while (i>=0 && j>=0){
-            if(nums1[i]< nums2[j]){
-                nums1[index] = nums2[j];
-                index--;
-                j--;
-            }else{
-                nums1[index] = nums1[i];
-                index--;
-                i--;
-            }
+      while(i>=0 && j>=0){
+        if(nums1[i]<nums2[j]){
+            nums1[index--] = nums2[j];
+
+            j--; 
+        }else{
+            nums1[index--] = nums1[i--];
         }
 
-        while(j>=0){
-            nums1[index] = nums2[j];
-            index--;
-            j--;
-        }
+      }
+
+      while(j>=0){
+        nums1[index--] = nums2[j--];
+      }
+
     }
 }
 ```
