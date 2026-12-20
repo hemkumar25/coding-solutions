@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given a string  **s**  consisting of lowercase English Letters. return the first non-repeating character in  **s**. If there is no non-repeating character, return  **'$'**.
+Given a string **s** consisting of lowercase English Letters. return the first non-repeating character in **s**. If there is no non-repeating character, return **'$'**.
 
  **Examples:** 
 
@@ -12,15 +12,11 @@ Given a string  **s**  consisting of lowercase English Letters. return the first
 Input: s = "geeksforgeeks"
 Output: 'f'
 Explanation: In the given string, 'f' is the first character in the string which does not repeat.
-```
-
-```
+``` ```
 Input: s = "racecar"
 Output: 'e'
 Explanation: In the given string, 'e' is the only character in the string which does not repeat.
-```
-
-```
+``` ```
 Input: s = "aabbccc"
 Output: '$'
 Explanation: All the characters in the given string are repeating.
@@ -29,9 +25,9 @@ Explanation: All the characters in the given string are repeating.
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.2 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-17T15:52:23.625Z  
+**Submitted:** 2026-12-20T06:48:02.595Z  
 
 ```java
 class Solution {
