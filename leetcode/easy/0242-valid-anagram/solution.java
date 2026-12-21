@@ -4,12 +4,28 @@ class Solution {
             return false;
         }
 
-        char [] s1 = s.toCharArray();
-        char [] t1 = t.toCharArray();
+        // char [] s1 = s.toCharArray();
+        // char [] t1 = t.toCharArray();
 
-        Arrays.sort(s1);
-        Arrays.sort(t1);
+        // Arrays.sort(s1);
+        // Arrays.sort(t1);
 
-        return Arrays.equals(s1,t1);
+        // return Arrays.equals(s1,t1);
+
+        int [] freq = new int[26];
+
+        for(int i = 0 ; i<s.length(); i++){
+            freq[s.charAt(i) -  'a']++;
+        } 
+        for(int i = 0 ; i<t.length(); i++){
+            freq[t.charAt(i) -  'a']--;
+        } 
+
+        for(int i=0; i<freq.length;i++){
+            if(freq[i]!=0){
+                return false;
+            }
+        }
+        return true;
     }
 }
