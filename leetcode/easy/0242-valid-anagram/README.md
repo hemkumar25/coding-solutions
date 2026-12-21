@@ -37,8 +37,8 @@ Java
 
 **Language:** Java  
 **Runtime:** 4 ms (beats 90.61%)  
-**Memory:** 45.9 MB (beats 38.82%)  
-**Submitted:** 2026-12-21T15:29:53.946Z  
+**Memory:** 44 MB (beats 64.33%)  
+**Submitted:** 2026-12-21T15:39:21.778Z  
 
 ```java
 class Solution {
@@ -47,13 +47,29 @@ class Solution {
             return false;
         }
 
-        char [] s1 = s.toCharArray();
-        char [] t1 = t.toCharArray();
+        // char [] s1 = s.toCharArray();
+        // char [] t1 = t.toCharArray();
 
-        Arrays.sort(s1);
-        Arrays.sort(t1);
+        // Arrays.sort(s1);
+        // Arrays.sort(t1);
 
-        return Arrays.equals(s1,t1);
+        // return Arrays.equals(s1,t1);
+
+        int [] freq = new int[26];
+
+        for(int i = 0 ; i<s.length(); i++){
+            freq[s.charAt(i) -  'a']++;
+        } 
+        for(int i = 0 ; i<t.length(); i++){
+            freq[t.charAt(i) -  'a']--;
+        } 
+
+        for(int i=0; i<freq.length;i++){
+            if(freq[i]!=0){
+                return false;
+            }
+        }
+        return true;
     }
 }
 ```
